@@ -7,11 +7,11 @@
 Summary: A framework and a set of enhanced widgets based on PyGTK
 Name:    python-kiwi
 Version: 1.9.41.post1
-Release: 1
+Release: 2
 Source0: https://pypi.python.org/packages/source/k/kiwi-gtk/kiwi-gtk-%{version}.tar.gz
 License: LGPLv2+
 Group:   Development/Python
-Url:     https://www.async.com.br/projects/kiwi/
+Url:     https://osinside.github.io/kiwi/
 BuildRequires: pkgconfig(python2)
 BuildRequires: pygtk2.0-devel
 BuildRequires: python2-setuptools
